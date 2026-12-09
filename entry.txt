@@ -1,0 +1,1 @@
+revert countdown widget: it counted down to Friday and took checkout down with it
